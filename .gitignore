@@ -1,0 +1,13 @@
+# OS
+.DS_Store
+
+# Design and planning notes, and the résumé source: kept locally, not published.
+# (README.md is the one markdown file that stays.)
+*.md
+!README.md
+
+# Full-size source images. The site uses the web-sized copies in assets/img/.
+assets/source/
+
+# Local tooling
+node_modules/
