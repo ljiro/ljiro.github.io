@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Liam Morales — AI &amp; Machine Learning Engineer</title>
+  <meta name="description" content="Liam Morales is an AI and machine learning engineer building geospatial ML, data pipelines and retrieval-grounded LLM systems." />
+  <meta property="og:title" content="Liam Morales — AI &amp; Machine Learning Engineer" />
+  <meta property="og:description" content="I build software that holds up in production." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://ljiro.github.io/" />
+  <meta name="theme-color" content="#fbfbf8" />
+  <script>
+    /* Dev-only dark mode. Visitors never get the switch and always see the light theme.
+       Dev = localhost / file:// / ?dev (remembered on this browser; ?dev=off clears it). */
+    (function () {
+      try {
+        var q = new URLSearchParams(location.search), ls = window.localStorage;
+        if (q.get("dev") === "off") ls.removeItem("dev"); else if (q.has("dev")) ls.setItem("dev", "1");
+        var dev = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname) || location.protocol === "file:" || ls.getItem("dev") === "1";
+        window.__DEV__ = dev;
+        if (dev && ls.getItem("theme") === "dark") document.documentElement.setAttribute("data-theme", "dark");
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="icon" href="assets/img/brand/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="stylesheet" href="assets/css/soilscan-demo.css" />
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/demos/soilscan-model.js" defer></script>
+  <script src="assets/js/demos/soilscan-demo.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="Liam Morales, back to top">
+        <svg class="brand-mark" viewBox="0 0 16 20" width="16" height="20" aria-hidden="true" focusable="false">
+          <rect x="0" y="0" width="4" height="4" fill="#ffaf01"/>
+          <rect x="0" y="4" width="4" height="4" fill="#ff8204"/>
+          <rect x="0" y="8" width="4" height="4" fill="#fa500f"/>
+          <rect x="0" y="12" width="4" height="4" fill="#e51300"/>
+          <rect x="4" y="12" width="4" height="4" fill="#e51300"/>
+          <rect x="8" y="12" width="4" height="4" fill="#c4001d"/>
+        </svg>
+        <span data-site="name">Liam Morales</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="menu-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Menu</span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#building">Now</a></li>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li class="nav-spacer"><a href="https://github.com/ljiro" data-site="github" rel="noopener" target="_blank">GitHub<span class="visually-hidden"> (opens in new tab)</span></a></li>
+          <li class="nav-cta"><a href="#contact">Get in touch<span class="px-arrow" aria-hidden="true"></span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <!-- Hero -->
+    <section id="top" class="hero container" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span data-site="name">Liam Morales</span> / <span data-site="role">AI &amp; Machine Learning Engineer</span></p>
+        <h1 id="hero-title">I Build</h1>
+        <p class="lede">
+          I'm a machine learning and AI engineer. I've shipped geospatial ML for soil analysis,
+          data pipelines serving 500+ clients, and retrieval-grounded LLM assistants. I take each one
+          from the data and models all the way to the APIs that put it in production.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-dark" href="#work">See my work<span class="px-arrow" aria-hidden="true"></span></a>
+          <a class="btn btn-secondary" href="#contact">Let's talk</a>
+        </div>
+      </div>
+      <figure class="hero-portrait">
+        <img src="assets/img/brand/hero.jpg" width="581" height="871" alt="Portrait of Liam Morales in a cream barong" fetchpriority="high" decoding="async" />
+        <span class="px-block px-block-orange" aria-hidden="true"></span>
+        <span class="px-block px-block-yellow" aria-hidden="true"></span>
+      </figure>
+      <ul class="proof-points" id="proof-points" aria-label="Highlights"></ul>
+    </section>
+
+    <!-- Building now -->
+    <section id="building" class="band band-tint-1" aria-labelledby="building-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Right now</p>
+          <h2 id="building-title">What I'm working on</h2>
+          <p class="section-desc">Projects I’m building and open-source work I’ve contributed to, straight from my GitHub.</p>
+        </div>
+        <div id="now-deck" class="now-deck-wrap"></div>
+      </div>
+    </section>
+
+    <!-- Work -->
+    <section id="work" class="band" aria-labelledby="work-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Selected work</p>
+          <h2 id="work-title">Systems, full-stack products and machine learning research</h2>
+        </div>
+        <div class="projects" id="projects"></div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="band band-tint-2" aria-labelledby="experience-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Experience</p>
+          <h2 id="experience-title">Where I've done the work</h2>
+        </div>
+        <ol class="timeline" id="timeline"></ol>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="band band-dark" aria-labelledby="contact-title">
+      <div class="container contact">
+        <p class="eyebrow">Contact</p>
+        <h2 id="contact-title">Let's talk about some nerdy stuff.</h2>
+        <p class="lede">I'm interested in machine learning and AI engineering work: production ML systems, retrieval and LLM pipelines, and geospatial models.</p>
+        <div class="contact-actions">
+          <a class="btn btn-accent" href="mailto:liamjiromorales5@gmail.com" data-site="email-link">Email me<span class="px-arrow" aria-hidden="true"></span></a>
+          <button class="btn btn-secondary" type="button" id="copy-email">Copy address</button>
+          <span class="copy-status" id="copy-status" role="status" aria-live="polite"></span>
+        </div>
+        <p class="contact-secondary">
+          Or find me on
+          <a href="https://github.com/ljiro" data-site="github" rel="noopener" target="_blank">GitHub</a>
+          and
+          <a href="https://www.linkedin.com/" data-site="linkedin" rel="noopener" target="_blank">LinkedIn</a>.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-cell">
+        <p class="footer-name" data-site="name">Liam Morales</p>
+        <p class="muted" data-site="role">AI &amp; Machine Learning Engineer</p>
+      </div>
+      <nav class="footer-cell" aria-label="Footer">
+        <p class="footer-heading">Explore</p>
+        <ul>
+          <li><a href="#building">Now</a></li>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#experience">Experience</a></li>
+        </ul>
+      </nav>
+      <div class="footer-cell">
+        <p class="footer-heading">Connect</p>
+        <ul class="footer-social">
+          <li><a href="mailto:liamjiromorales5@gmail.com" data-site="email-link">Email</a></li>
+          <li><a href="https://github.com/ljiro" data-site="github" rel="noopener" target="_blank">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/" data-site="linkedin" rel="noopener" target="_blank">LinkedIn</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-legal">
+      <p class="copyright">© <span id="year">2026</span> <span data-site="name">Liam Morales</span>. All rights reserved.</p>
+    </div>
+    <div class="sunset-bands" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+  </footer>
+</body>
+</html>
