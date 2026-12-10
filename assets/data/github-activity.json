@@ -1,0 +1,49 @@
+{
+  "generatedAt": "2026-12-10T12:08:43.192Z",
+  "repos": {
+    "ljiro/barnhouse": {
+      "pushedAt": "2026-12-10T08:57:30Z",
+      "description": "",
+      "language": "Rust",
+      "stars": 0,
+      "archived": false,
+      "fork": false,
+      "url": "https://github.com/ljiro/barnhouse"
+    },
+    "HKUDS/CLI-Anything": {
+      "pushedAt": "2026-11-20T10:05:15Z",
+      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "language": "Python",
+      "stars": 72380,
+      "archived": false,
+      "fork": false,
+      "url": "https://github.com/HKUDS/CLI-Anything"
+    },
+    "agentclientprotocol/java-sdk": {
+      "pushedAt": "2026-12-02T18:19:32Z",
+      "description": "",
+      "language": "Java",
+      "stars": 86,
+      "archived": false,
+      "fork": false,
+      "url": "https://github.com/agentclientprotocol/java-sdk"
+    },
+    "ljiro/chainsight": {
+      "pushedAt": "2026-11-28T07:49:13Z",
+      "description": "",
+      "language": "Python",
+      "stars": 0,
+      "archived": false,
+      "fork": false,
+      "url": "https://github.com/ljiro/chainsight"
+    }
+  },
+  "prs": {
+    "HKUDS/CLI-Anything#798": {
+      "state": "open",
+      "title": "feat(cli-hub): install Python harnesses with uv tool when pip is unavailable (#495)",
+      "url": "https://github.com/HKUDS/CLI-Anything/pull/798",
+      "updatedAt": "2026-12-03T07:46:36Z"
+    }
+  }
+}
