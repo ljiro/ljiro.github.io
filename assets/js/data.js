@@ -20,14 +20,14 @@ window.SITE = {
 
   /* "Right now" deck, in display order. Sourced from github.com/ljiro (public activity, Dec 2026).
      kind: "Project" | "Open source". logo: leave "" for the placeholder, or set an image path
-     (e.g. "assets/img/logos/barnhouse.svg") and it replaces the placeholder. */
+     (e.g. "assets/img/logos/barnhouse.png") and it replaces the placeholder. */
   building: [
     {
       kind: "Project",
       repo: "ljiro/barnhouse",
       url: "https://github.com/ljiro/barnhouse",
       title: "Barnhouse",
-      logo: "",
+      logo: "assets/img/logos/barnhouse.png",
       tag: "Rust",
       summary:
         "Local-first engineering intelligence for AI coding agents. It gives them persistent knowledge of your repositories: indexing, memory and task context.",
@@ -69,7 +69,7 @@ window.SITE = {
       repo: "ljiro/chainsight",
       url: "https://github.com/ljiro/chainsight",
       title: "ChainSight",
-      logo: "",
+      logo: "assets/img/logos/chainsight.png",
       tag: "Python",
       summary:
         "Open-source maritime intelligence and quantitative analytics: live vessel tracking, multi-carrier shipment visibility and predictive logistics models.",
