@@ -14,7 +14,7 @@ window.SITE = {
   proofPoints: [
     { value: "B.S. Computer Science", label: "Saint Louis University · Cum laude, 2026" },
     { value: "500+ clients", label: "served by ML and data-processing solutions I shipped" },
-    { value: "20 min → 30 sec", label: "soil analysis per field, with a geospatial ML system" },
+    { value: "20 min → 5 sec", label: "soil analysis per field, with a geospatial ML system" },
     { value: "1st place ×3", label: "DOST Innovation Summit and two Cordinnovation 2025 tracks" },
   ],
 
@@ -104,7 +104,7 @@ window.SITE = {
         after: [
           "Send a GeoJSON field polygon to the prediction API",
           "The pipeline builds the 57 geospatial features automatically",
-          "N, P, K and pH predictions return in about 30 seconds",
+          "N, P, K and pH predictions return in about 5 seconds",
         ],
       },
     },
@@ -186,7 +186,7 @@ window.SITE = {
       org: "Department of Science and Technology · Hybrid, contractual",
       dates: "Jul 2025 — Jul 2026",
       description:
-        "Built and deployed a geospatial machine learning system for soil nutrient assessment, cutting analysis from about 20 minutes to 30 seconds per field.",
+        "Built and deployed a geospatial machine learning system for soil nutrient assessment, cutting analysis from about 20 minutes to 5 seconds per field.",
       tags: ["PyTorch", "FastAPI", "Sentinel-2", "Random Forest", "SVM"],
     },
     {
