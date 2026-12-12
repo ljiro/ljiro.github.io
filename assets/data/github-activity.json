@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-11T09:18:03.407Z",
+  "generatedAt": "2026-12-12T05:57:49.328Z",
   "repos": {
     "ljiro/barnhouse": {
-      "pushedAt": "2026-12-11T08:53:52Z",
+      "pushedAt": "2026-12-12T05:54:10Z",
       "description": "",
       "language": "Rust",
       "stars": 0,
@@ -14,13 +14,13 @@
       "pushedAt": "2026-11-20T10:05:15Z",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
-      "stars": 72629,
+      "stars": 72800,
       "archived": false,
       "fork": false,
       "url": "https://github.com/HKUDS/CLI-Anything"
     },
     "agentclientprotocol/java-sdk": {
-      "pushedAt": "2026-12-02T18:19:32Z",
+      "pushedAt": "2026-12-11T21:17:41Z",
       "description": "",
       "language": "Java",
       "stars": 86,
