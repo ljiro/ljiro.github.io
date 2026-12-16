@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T06:00:01.853Z",
+  "generatedAt": "2026-12-16T17:24:35.302Z",
   "repos": {
     "ljiro/barnhouse": {
       "pushedAt": "2026-12-15T12:48:39Z",
@@ -14,7 +14,7 @@
       "pushedAt": "2026-11-20T10:05:15Z",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
-      "stars": 73969,
+      "stars": 74099,
       "archived": false,
       "fork": false,
       "url": "https://github.com/HKUDS/CLI-Anything"
